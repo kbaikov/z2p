@@ -14,7 +14,7 @@ path = "src/main.rs"
 actix-session = { version = "*", features = ["redis-session-native-tls"] }
 actix-web = "*"
 actix-web-flash-messages = { version = "*", features = ["cookies"] }
-anyhow = "1"
+anyhow = "*"
 argon2 = { version = "0.5", features = ["std"] }
 base64 = "*"
 chrono = { version = "*", default-features = false, features = ["clock"] }
@@ -26,7 +26,7 @@ serde = "*"
 serde-aux = "*"
 serde_json = "*"
 sqlx = { version = "*", default-features = false, features = ["chrono", "macros", "migrate", "postgres", "runtime-tokio", "uuid"] }
-thiserror = "2"
+thiserror = "*"
 tokio = { version = "*", features = ["macros", "rt", "rt-multi-thread"] }
 tracing = { version = "*", features = ["log"] }
 tracing-actix-web = "*"
